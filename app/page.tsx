@@ -1,6 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import Services from "@/components/Services";
+import SignatureStyles from "@/components/SignatureStyles";
 import Lookbook from "@/components/Lookbook";
 import ServiceModes from "@/components/ServiceModes";
 import Reviews from "@/components/Reviews";
@@ -18,7 +18,7 @@ export default function Home() {
       <Header />
       <Hero />
       <Marquee />
-      <Services />
+      <SignatureStyles />
       <Lookbook preview />
       <ServiceModes />
       <Reviews />
